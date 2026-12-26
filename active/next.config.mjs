@@ -23,6 +23,9 @@ const CONTENT_SECURITY_POLICY = [
 
 /** @type {import('next').NextConfig} */
 const nextConfig = {
+    // Generate a static export in the `out` directory
+    output: 'export',
+
     // Disable the "X-Powered-By: Next.js" header for security
     poweredByHeader: false,
 
