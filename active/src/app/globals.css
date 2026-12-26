@@ -16,9 +16,10 @@
      Colors — Base
   -------------------------------------------------------------------------- */
    --background: #ffffff;
-   --foreground: #363636;
+   --foreground: #1a1a1a;
+   --foreground-muted: #6b7280;
    --foreground-05: #3636368f;
-   --overlay: #ecf0f4;
+   --overlay: #f4f4f5;
 
    /* Brand */
    --cat-color: #a4e84c;
@@ -35,7 +36,7 @@
   -------------------------------------------------------------------------- */
 
    /* Borders */
-   --color-border: rgba(0, 0, 0, 0.06);
+   --color-border: rgba(0, 0, 0, 0.08);
    --color-border-subtle: rgba(0, 0, 0, 0.05);
    --color-border-divider: rgba(0, 0, 0, 0.10);
 
@@ -52,10 +53,11 @@
    --color-link-highlight-text: #ffffff;
 
    /* Glass / Frosted surfaces */
-   --color-glass-bg: rgba(255, 255, 255, 0.70);
+   --color-glass-bg: rgba(255, 255, 255, 0.80);
    --color-icon-highlight-bg: rgba(255, 255, 255, 0.20);
 
    /* Solid surface alias (toast background, elevated cards) */
+   --color-surface: #ffffff;
    --color-surface-elevated: #ffffff;
 
    /* --------------------------------------------------------------------------
@@ -131,31 +133,33 @@
    for base colors — only for structural dark-only values (glass, surfaces).
 -------------------------------------------------------------------------- */
 [data-theme="dark"] {
-   --background: #000000;
-   --foreground: #C9C9C9;
+   --background: #0a0a0a;
+   --foreground: #e4e4e7;
+   --foreground-muted: #71717a;
    --foreground-05: #C9C9C98F;
-   --overlay: #0f0f0f;
+   --overlay: #111111;
 
    /* Green — bright brand green replaces dark forest green in dark mode */
    --green-primary: var(--cat-color);
-   --green-bg: rgba(12, 112, 40, 0.25);
+   --green-bg: rgba(12, 112, 40, 0.20);
 
    /* Borders */
    --color-border: rgba(255, 255, 255, 0.08);
-   --color-border-subtle: rgba(255, 255, 255, 0.08);
+   --color-border-subtle: rgba(255, 255, 255, 0.05);
    --color-border-divider: rgba(255, 255, 255, 0.10);
 
    /* Shadows */
    --color-shadow-sm: rgba(0, 0, 0, 0.20);
-   --color-shadow-md: rgba(0, 0, 0, 0.20);
-   --color-shadow-lg: rgba(0, 0, 0, 0.40);
-   --color-shadow-xl: rgba(0, 0, 0, 0.40);
+   --color-shadow-md: rgba(0, 0, 0, 0.30);
+   --color-shadow-lg: rgba(0, 0, 0, 0.50);
+   --color-shadow-xl: rgba(0, 0, 0, 0.60);
 
    /* Glass */
-   --color-glass-bg: rgba(15, 15, 15, 0.70);
+   --color-glass-bg: rgba(10, 10, 10, 0.80);
 
    /* Surface */
-   --color-surface-elevated: #1a1a1a;
+   --color-surface: #141414;
+   --color-surface-elevated: #1c1c1c;
 }
 
 /* ============================================================================
