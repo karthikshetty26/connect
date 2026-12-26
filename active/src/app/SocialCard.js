@@ -17,7 +17,7 @@ export default function SocialCard({
       target="_blank"
       rel="noopener noreferrer"
     >
-      {name === "Portfolio" && (
+      {name === "Personal Site" && (
         <div className={HOMECSS.decorative_grid}>
           <div />
           <div />

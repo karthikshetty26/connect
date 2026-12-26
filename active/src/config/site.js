@@ -10,7 +10,7 @@ export const SITE_CONFIG = {
 
   profile: {
     name: "Karthik Shetty",
-    bio: "Developer and digital craftsman building minimalist experiences for the modern society. Exploring the intersection of design, code, and human interaction.",
+    bio: "Curious by nature. Always building something. I build things, chase ideas, and write about what I learn along the way.",
   },
 
   analytics: {
@@ -19,11 +19,11 @@ export const SITE_CONFIG = {
 
   uiText: {
     appTitle: "Connect with Karthik Shetty",
-    appDescription: "Find all my important links in one place! Connect with me through my portfolio, GitHub, LinkedIn, YouTube channels, and social media profiles.",
-    openGraphDescription: "All my essential links in one place. Connect with me on various platforms and explore my work.",
+    appDescription: "Personal link hub for Karthik Shetty — curious by nature, always building something. Find my personal site, work, writing, GitHub, LinkedIn, YouTube, and socials.",
+    openGraphDescription: "Curious by nature. Always building something. All my links in one place.",
     siteName: "Karthik Shetty | Connect",
     sharingImageAlt: "Karthik Shetty - Connect with Me",
-    keywords: "Karthik Shetty, social links, connect with me, link-sharing, portfolio links, GitHub, LinkedIn, YouTube, web development, full stack developer, React, Next.js, Angular, Java, MySQL",
+    keywords: "Karthik Shetty, personal website, builder, software developer, writing, social links, connect, GitHub, LinkedIn, YouTube, India, Mangaluru, Tulunadu",
     copyToast: "Link copied! Connect with me anytime...",
     toggleThemeAriaLabel: "Toggle Theme",
     copyUrlAriaLabel: "Copy Page URL",
@@ -31,12 +31,12 @@ export const SITE_CONFIG = {
   },
 
   blogModal: {
-    heading: "Read Articles On",
-    ctaLabel: "Read Articles",
+    heading: "Read Writing On",
+    ctaLabel: "Read Writing",
     platforms: [
       {
         title: "Hashnode",
-        href: "https://hashnode.com/@Karthikshetty",
+        href: "https://karthikshetty.hashnode.dev/",
       },
       {
         title: "Medium",
@@ -55,24 +55,17 @@ export const SITE_CONFIG = {
 
   twitter: {
     card: "summary_large_image",
-    creator: "@karthikshettyyy",
-    description: "Find all my important links in one place, including portfolio, GitHub, LinkedIn, and social media.",
+    creator: "@KarthikShettyyy",
+    description: "Curious by nature. Always building something. Find all my links in one place.",
   },
 
   socialLinks: [
     {
       href: "https://karthikshetty.info/",
-      name: "Portfolio",
+      name: "Personal Site",
       type: "Website",
-      description: "A closer look at the work I’ve built and how I approach it.",
-      linkText: "View Projects",
-    },
-    {
-      href: "https://karthikshetty.info/services",
-      name: "Services",
-      type: "Service",
-      description: "Helping you build things that actually work.",
-      linkText: "Learn More",
+      description: "Stories, experiments, and things I've built along the way.",
+      linkText: "Explore my work",
     },
     {
       href: "https://www.linkedin.com/in/karthikshetty26/",
@@ -85,7 +78,7 @@ export const SITE_CONFIG = {
       href: "https://github.com/karthikshetty26",
       name: "GitHub",
       type: "GitHub",
-      description: "Code behind my projects and experiments.",
+      description: "Experiments, side projects, and the code behind them.",
       linkText: "View Code",
     },
     {
@@ -97,30 +90,30 @@ export const SITE_CONFIG = {
     },
     {
       isModal: true,
-      name: "Read Articles",
+      name: "Writing",
       type: "Blog",
-      description: "What building teaches me along the way.",
-      linkText: "Read Articles",
+      description: "Thoughts, notes, and lessons learned along the way.",
+      linkText: "Read Writing",
     },
     {
       href: "https://www.youtube.com/@karthiksinfo2020",
       name: "YouTube",
       type: "YouTube",
-      description: "Just me trying things - vlogs, reviews, random stuff.",
+      description: "Casual vlogs and trying out different ideas to see what sticks.",
       linkText: "Subscribe",
     },
     {
       href: "https://www.instagram.com/karthikshettysocial/",
       name: "Instagram",
       type: "Instagram",
-      description: "Personal side, nothing to do with code.",
+      description: "Life outside code — places, moments, and everyday things.",
       linkText: "Follow",
     },
     {
       href: `mailto:${process.env.NEXT_PUBLIC_CONTACT_EMAIL}`,
       name: "Gmail",
       type: "Mail",
-      description: "Inquiries and collaboration requests.",
+      description: "Say hello, share an idea, or just start a conversation.",
       linkText: "Send Email",
       isHighlight: true,
     },
