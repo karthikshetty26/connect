@@ -61,7 +61,7 @@ export const SITE_CONFIG = {
 
   socialLinks: [
     {
-      href: "https://karthikshetty.info/",
+      href: "https://karthikshetty.com/",
       name: "Personal Site",
       type: "Website",
       description: "Stories, experiments, and things I've built along the way.",
